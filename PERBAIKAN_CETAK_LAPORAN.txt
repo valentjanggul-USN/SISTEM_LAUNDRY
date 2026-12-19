@@ -1,0 +1,14 @@
+PERBAIKAN CETAK LAPORAN
+
+Masalah:
+Saat mencetak laporan, halaman preview kosong karena aturan CSS cetak struk menyembunyikan seluruh .app-shell.
+
+Perbaikan:
+- Aturan cetak struk sekarang hanya menyembunyikan toolbar pada halaman bukti transaksi.
+- Konten laporan tetap terlihat saat dicetak.
+- Navigasi dan kontrol filter disembunyikan pada hasil cetak, sementara informasi periode tetap dicetak.
+- Laporan menggunakan ukuran kertas A4 landscape.
+- Bukti transaksi tetap menggunakan lebar kertas thermal 80 mm.
+- URL CSS diberi versi agar browser memuat stylesheet terbaru.
+
+Setelah menyalin ZIP ini ke folder proyek, jalankan kembali server bila perlu dan refresh browser dengan Ctrl+F5.
